@@ -1,7 +1,7 @@
 # nixos-rice-with-noctalia
 This is my nixos rice but insted of using waybar, mako and hyprpaper etc i am using this right now.
 
-Right now i am trying to make it lighter and faster pls wait (someone told me to do this on reddit). 
+Right now i am trying to make it lighter and faster. (someone told me to do this on reddit). 
 
 <img width="1600" height="900" alt="screenshot-2026-12-06_22-04-27" src="https://github.com/user-attachments/assets/74649780-0e4f-4f2b-af64-86592c5f27a0" />
 
