@@ -1,0 +1,22 @@
+{
+  "Applications": {
+    "/home/aadidev/.local/share/applications/chrome-hnpfjngllnobngcgfapefoaidbinmjnm-Default.desktop": 1,
+    "/run/current-system/sw/share/applications/brave-browser.desktop": 2,
+    "/run/current-system/sw/share/applications/chromium-browser.desktop": 3,
+    "/run/current-system/sw/share/applications/dev.noctalia.Noctalia.desktop": 2,
+    "/run/current-system/sw/share/applications/firefox.desktop": 1,
+    "/run/current-system/sw/share/applications/io.github.bluemancz.hyprmod.desktop": 1,
+    "/run/current-system/sw/share/applications/librewolf.desktop": 2,
+    "/run/current-system/sw/share/applications/mullvad-browser.desktop": 1,
+    "/run/current-system/sw/share/applications/org.gnome.Loupe.desktop": 2,
+    "/run/current-system/sw/share/applications/org.gnome.Nautilus.desktop": 1,
+    "/run/current-system/sw/share/applications/org.gnome.Papers.desktop": 1,
+    "/run/current-system/sw/share/applications/org.gnome.Snapshot.desktop": 2,
+    "/run/current-system/sw/share/applications/org.pulseaudio.pavucontrol.desktop": 1,
+    "/run/current-system/sw/share/applications/virtualbox.desktop": 2,
+    "/run/current-system/sw/share/applications/xterm.desktop": 2
+  },
+  "Panels": {
+    "cc-tab:system": 1
+  }
+}
