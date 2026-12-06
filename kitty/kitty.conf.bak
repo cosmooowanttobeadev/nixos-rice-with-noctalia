@@ -1,0 +1,14 @@
+# vim:fileencoding=utf-8:foldmethod=marker
+
+
+#kitty opacity
+
+background_opacity 0.85
+
+shell /run/current-system/sw/bin/fish
+
+
+#: }}}
+
+#: }}}
+include themes/noctalia.conf
